@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Tab2Obsidian</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+    <div class="header">
+        <h2>Tab2Obsidian</h2>
+        <div style="display: flex; gap: 5px;">
+            <button id="toggleSelect" style="font-size: 11px; padding: 2px 6px;">全解除</button>
+            <button id="openOptions" title="設定">&#9881;</button>
+        </div>
+    </div>
+
+    <div id="tabs-list-container">
+        <div id="tabs-list">
+            <!-- Tabs will be injected here -->
+        </div>
+    </div>
+
+    <div class="actions">
+        <button id="analyzeBtn" class="primary">AI分析して保存</button>
+        <button id="quickSaveBtn" class="secondary">クイック保存 (URLのみ)</button>
+    </div>
+
+    <div id="progress-container" class="hidden">
+        <div id="progress-bar-bg">
+            <div id="progress-bar-fill"></div>
+        </div>
+        <div id="status-text">準備完了</div>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+
+</html>
